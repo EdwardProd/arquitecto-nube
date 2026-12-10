@@ -62,6 +62,11 @@ CATEGORIAS = {
         "gcp": "Firestore", "aws": "Amazon DynamoDB", "azure": "Azure Cosmos DB", "capa": "Datos",
         "uso": "Documentos o pares clave-valor con esquema flexible",
         "cobro": "Por lecturas, escrituras y GB guardado", "alias": ["DynamoDB", "Cosmos DB", "MongoDB"]},
+      "Caché en memoria": {
+        "gcp": "Memorystore", "aws": "Amazon ElastiCache", "azure": "Azure Cache for Redis", "capa": "Datos",
+        "uso": "Almacena datos en RAM para respuestas muy rápidas",
+        "cobro": "Por capacidad de memoria (GB) y tipo de instancia",
+        "alias": ["Redis", "Memcached", "Memorystore", "ElastiCache"]},
     "Almacén de datos analítico": {
         "gcp": "BigQuery", "aws": "Amazon Redshift", "azure": "Microsoft Fabric Data Warehouse", "capa": "Datos",
         "uso": "Consultas SQL sobre grandes volúmenes para análisis",
