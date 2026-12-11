@@ -176,6 +176,15 @@ CATEGORIAS = {
         "uso": "Una sola entrada para las APIs, con control de acceso y límite de consultas",
         "cobro": "Por número de llamadas atendidas o, en algunos niveles, por capacidad reservada",
         "alias": ["Apigee", "APIM", "API Management"]},
+    "Base de datos en memoria": {
+        "gcp": "Memorystore",
+        "aws": "Amazon ElastiCache",
+        "azure": "Azure Cache for Redis",
+        "capa": "Datos",
+        "uso": "Guarda datos frecuentes o temporales en memoria para consultas muy rápidas",
+        "cobro": "Por capacidad de memoria (GB) y tiempo de ejecución",
+        "alias": ["Redis", "Memcached", "Memorystore", "ElastiCache", "caché"],
+    },
   }
 # Buenas prácticas: (pilar, qué se revisa, categorías que la cumplen, sugerencia si falta)
 PRACTICAS = [
