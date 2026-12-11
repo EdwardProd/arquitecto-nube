@@ -166,8 +166,17 @@ CATEGORIAS = {
         "gcp": "Cloud Billing (presupuestos y alertas)", "aws": "AWS Budgets", "azure": "Microsoft Cost Management",
         "capa": "Operación", "uso": "Muestra el gasto y avisa al acercarse a un monto", "cobro": "Sin costo",
         "alias": ["presupuesto", "alertas de presupuesto", "Cost Explorer", "FinOps"]},
-}
-
+    "Tableros e informes (BI)": {
+        "gcp": "Data Studio", "aws": "AWS Quick Sight", "azure": "Power BI", "capa": "Datos",
+        "uso": "Tableros e informes para que las personas exploren los datos sin programar",
+        "cobro": "Por usuario o por capacidad, según el plan; algunos tienen versión gratuita",
+        "alias": ["BI", "Looker Studio", "Amazon QuickSight", "QuickSight"]},
+    "Puerta de enlace de APIs": {
+        "gcp": "API Gateway", "aws": "Amazon API Gateway", "azure": "Azure API Management", "capa": "Integración",
+        "uso": "Una sola entrada para las APIs, con control de acceso y límite de consultas",
+        "cobro": "Por número de llamadas atendidas o, en algunos niveles, por capacidad reservada",
+        "alias": ["Apigee", "APIM", "API Management"]},
+  }
 # Buenas prácticas: (pilar, qué se revisa, categorías que la cumplen, sugerencia si falta)
 PRACTICAS = [
     ("Seguridad", "Las claves están fuera del código",
