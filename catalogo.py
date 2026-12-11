@@ -1,7 +1,7 @@
 """
 Catálogo fijo del Arquitecto en la nube: todo lo de este archivo está escrito a mano y no gasta cuota.
 
-- CATEGORIAS: 32 tipos de servicio con su nombre en Google Cloud, AWS y Azure, la capa a la que
+- CATEGORIAS: 36 tipos de servicio con su nombre en Google Cloud, AWS y Azure, la capa a la que
   pertenecen, cómo cobran (sin precios: cambian con frecuencia) y otros nombres conocidos.
 - PRACTICAS: las 8 buenas prácticas que revisa la app (inspiradas en los marcos Well-Architected).
 - PLANTILLAS: 6 arquitecturas de referencia para proyectos de datos e IA.
@@ -185,6 +185,13 @@ CATEGORIAS = {
         "cobro": "Por capacidad de memoria (GB) y tiempo de ejecución",
         "alias": ["Redis", "Memcached", "Memorystore", "ElastiCache", "caché"],
     },
+    "Notificaciones a personas": {
+        "gcp": "Firebase Cloud Messaging", "aws": "Amazon SES y AWS End User Messaging",
+        "azure": "Azure Communication Services", "capa": "Integración",
+        "uso": "Avisos a las personas por correo, SMS o notificación en el celular, p. ej. inventario por agotarse",
+        "cobro": "Por mensaje enviado (correo o SMS); las notificaciones push suelen ser gratuitas",
+        "alias": ["FCM", "Amazon SES", "SES", "Amazon Pinpoint", "Pinpoint", "SendGrid", "Twilio",
+                  "Notification Hubs", "notificaciones push", "SMS"]},
   }
 # Buenas prácticas: (pilar, qué se revisa, categorías que la cumplen, sugerencia si falta)
 PRACTICAS = [
