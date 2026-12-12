@@ -186,12 +186,12 @@ CATEGORIAS = {
         "alias": ["Redis", "Memcached", "Memorystore", "ElastiCache", "caché"],
     },
     "Notificaciones a personas": {
-        "gcp": "Firebase Cloud Messaging", "aws": "Amazon SES y AWS End User Messaging",
-        "azure": "Azure Communication Services", "capa": "Integración",
-        "uso": "Avisos a las personas por correo, SMS o notificación en el celular, p. ej. inventario por agotarse",
+        "gcp": "Firebase / SendGrid", "aws": "Amazon SNS", "azure": "Azure Notification Hubs", "capa": "Integración",
+        "uso": "Envía un correo o un SMS automáticamente cuando el inventario está bajo (producto por agotarse)",
         "cobro": "Por mensaje enviado (correo o SMS); las notificaciones push suelen ser gratuitas",
-        "alias": ["FCM", "Amazon SES", "SES", "Amazon Pinpoint", "Pinpoint", "SendGrid", "Twilio",
-                  "Notification Hubs", "notificaciones push", "SMS"]},
+        "alias": ["Notificaciones (Correo/SMS)", "Firebase Cloud Messaging", "FCM", "Amazon SES", "SES",
+                  "AWS End User Messaging", "Amazon Pinpoint", "Pinpoint", "Twilio",
+                  "Azure Communication Services", "Notification Hubs", "notificaciones push", "SMS"]},
   }
 # Buenas prácticas: (pilar, qué se revisa, categorías que la cumplen, sugerencia si falta)
 PRACTICAS = [
